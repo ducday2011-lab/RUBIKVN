@@ -1,0 +1,6 @@
+{
+  "name": "Rubik Đa Năng",
+  "description": "Ứng dụng web game lớp học tương tác 3D offline chạy trong 1 file HTML duy nhất với 3 chế độ: Gọi tên lên bảng, Kéo Co Rubik và Chia nhóm ngẫu nhiên.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
